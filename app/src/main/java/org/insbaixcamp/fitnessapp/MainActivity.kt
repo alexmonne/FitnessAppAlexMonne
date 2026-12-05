@@ -1,3 +1,5 @@
+package org.insbaixcamp.fitnessapp
+
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -15,6 +17,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import org.insbaixcamp.fitnessapp.ui.screen.EditProfileScreen
 import org.insbaixcamp.fitnessapp.ui.screen.ProfileScreen
+import org.insbaixcamp.fitnessapp.ui.vm.TrainingScreen
 import org.insbaixcamp.fitnessapp.ui.theme.FitnessAppTheme
 import java.time.temporal.ValueRange
 import java.util.Date
@@ -26,7 +29,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             FitnessAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    FitnesApp()
+                    TrainingScreen()
                 }
             }
         }
@@ -66,7 +69,7 @@ fun FitnesApp(){
 @Composable
 fun FitnessAppPreview() {
     FitnessAppTheme {
-        FitnesApp();
+        TrainingScreen();
     }
 }
 
