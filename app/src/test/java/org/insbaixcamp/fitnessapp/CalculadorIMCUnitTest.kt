@@ -121,4 +121,21 @@ class CalculadorIMCUnitTest {
         // Assert
         assertEquals(24.22, resultat, 0.1)
     }
+    @Test
+    fun calcularIMC_pesNaNAlcada170_retorna0() {
+        val pes = Double.NaN
+        val alcada = 170
+
+        val resultat = CalculadoraIMC.calcularIMC(pes, alcada)
+        assertEquals(0.0, resultat, 0.000001)
+    }
+
+    @Test
+    fun calcularIMC_pesInfinitPositiuAlcada170_retorna0() {
+        val pes = Double.POSITIVE_INFINITY
+        val alcada = 170
+
+        val resultat = CalculadoraIMC.calcularIMC(pes, alcada)
+        assertEquals(0.0, resultat, 0.000001)
+    }
 }
