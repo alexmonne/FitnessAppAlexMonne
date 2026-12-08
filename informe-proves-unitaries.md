@@ -32,6 +32,33 @@ Ara es mostra el codi dels 6 nous mètodes que s'han afegit a la classe `Calcula
 
 ## Activitat 3. Detecta una regressió
 
+### 1. Simulació de l'error a `CalculadoraIMC.kt`
+Anirem a la classe CalculadoraIMC
+<img width="1380" height="622" alt="image" src="https://github.com/user-attachments/assets/96ca0a26-ce7f-4f09-9fbf-ee70740b4a1d" />
+
+Canviarem de manera temporalment return round(imc * 100) / 100 per return round(imc)
+<img width="725" height="575" alt="image" src="https://github.com/user-attachments/assets/6ab1790b-1fe1-4c6b-890e-632b28d83368" />
+
+### 2. Execució de les proves i detecció de la fallada
+Executarem les proves que son 13 proves unitàries, ens **fallen 6 proves**, les altres **7 proves si que passen**.
+<img width="1747" height="335" alt="Captura de pantalla 2026-12-08 183414" src="https://github.com/user-attachments/assets/cb1fc360-c51f-4fcf-a60c-ef1a3b48f5e3" />
+
+Un cop acabada la regressió, tornarem a la classe `CalculadoraIMC.kt` i restaurarem la línia original a (`return round(imc * 100) / 100`)
+<img width="703" height="447" alt="image" src="https://github.com/user-attachments/assets/19882a7c-1ac9-46a4-b843-151dbe7f5c47" />
+
+Tornarem a executar les proves unitàries, i hauran de passar 13 proves  
+<img width="1862" height="472" alt="image" src="https://github.com/user-attachments/assets/0954372e-25a7-4828-a932-1b7d3ff0d707" />
+
+### Taula Activitat 3:
+
+
+
 
 
 ## Activitat 4. Nou requisit: valors no finits
+
+### 1. Fase Red 
+Afegirem dues proves unitàries independents a l'arxiu `CalculadorIMCUnitTest.kt`
+<img width="812" height="627" alt="image" src="https://github.com/user-attachments/assets/a427d6da-054f-4da4-8f72-20d4bb2a216b" />
+
+
