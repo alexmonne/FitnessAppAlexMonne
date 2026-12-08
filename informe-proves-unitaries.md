@@ -1,4 +1,4 @@
-# Informe de Proves Unitàries
+<img width="812" height="363" alt="image" src="https://github.com/user-attachments/assets/b38fffa8-5a11-49cf-91fa-f4a9505f7d40" /># Informe de Proves Unitàries
 
 **Branca de treball:** `practica-tests-unitaris`  
 **Classe provada:** `org.insbaixcamp.fitnessapp.tools.CalculadoraIMC`  
@@ -27,8 +27,10 @@
 <img width="645" height="251" alt="image" src="https://github.com/user-attachments/assets/8babcfc3-0bd1-4667-9aa3-e0dbd899f5dc" />
 
 ### Implementació dels nous mètodes de prova (Patró AAA)
-Ara es mostra el codi dels 6 nous mètodes que s'han afegit a la classe `CalculadorIMCUnitTest`
+Afegirem un nou mètode a la `CalculadorIMCUnitTest`
+<img width="812" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
 
+Ara es mostra els 6 nous mètodes que s'han afegit a la classe, i com podem veure si que passen i en total tenim 13 proves al arxiu `CalculadorIMCUnitTest`
 <img width="1791" height="451" alt="Captura de pantalla 2026-12-08 175434" src="https://github.com/user-attachments/assets/7cee4340-2f6b-494c-9cb0-fd897ad4b96c" />
 
 
