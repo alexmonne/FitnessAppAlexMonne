@@ -1,4 +1,4 @@
-<img width="812" height="363" alt="image" src="https://github.com/user-attachments/assets/b38fffa8-5a11-49cf-91fa-f4a9505f7d40" /># Informe de Proves Unitàries
+# Informe de Proves Unitàries
 
 **Branca de treball:** `practica-tests-unitaris`  
 **Classe provada:** `org.insbaixcamp.fitnessapp.tools.CalculadoraIMC`  
