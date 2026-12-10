@@ -8,11 +8,13 @@
 ### Taula Activitat 1:
 <img width="695" height="441" alt="image" src="https://github.com/user-attachments/assets/6653e53b-1fbd-4bff-858f-53d4bc59e2a6" />
 
-- Per què hi ha set mètodes però més de set combinacions d’entrada?
+<br>
+
+- Per què hi ha set mètodes però més de set combinacions d’entrada?<br>
   **Doncs perquè alguns mètodes inclouen dues comprovacions amb el assertEquals per agrupar casos semblants, i aixi sumant 9 combinacions en total.**
-- Quina funció té el tercer paràmetre d’assertEquals?
+- Quina funció té el tercer paràmetre d’assertEquals?<br>
  **Doncs la seva funció és definir el marge de tolerància, admès entre el valor esperat i el real en comparar decimals, el que fara aixo es que evitara que la prova falli**
-- Per què no cal un emulador?
+- Per què no cal un emulador?<br>
  **No cal emulador perque son proves unitàries locals, i no cal dependre de interficie gràfica ni de Android**
 
 ### Resultat inicial
