@@ -8,12 +8,12 @@
 ### Taula Activitat 1:
 <img width="695" height="441" alt="image" src="https://github.com/user-attachments/assets/6653e53b-1fbd-4bff-858f-53d4bc59e2a6" />
 
-* ** Per què hi ha set mètodes però més de set combinacions d’entrada?
-  **Pendent de resposta**
-* **  Quina funció té el tercer paràmetre d’assertEquals?
-**Pendent de resposta**
-* ** Per què no cal un emulador?
- **Pendent de resposta**
+** Per què hi ha set mètodes però més de set combinacions d’entrada?
+  **Doncs perquè alguns mètodes inclouen dues comprovacions amb el assertEquals per agrupar casos semblants, i aixi sumant 9 combinacions en total.**
+**  Quina funció té el tercer paràmetre d’assertEquals?
+ **Doncs la seva funció és definir el marge de tolerància, admès entre el valor esperat i el real en comparar decimals, el que fara aixo es que evitara que la prova falli**
+** Per què no cal un emulador?
+ **No cal emulador perque son proves unitàries locals, i no cal dependre de interficie gràfica ni de Android**
 
 ### Resultat inicial
 
@@ -80,11 +80,13 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 ### Taula Activitat 3:
 
-**Pendent de la taula**
+<img width="616" height="377" alt="image" src="https://github.com/user-attachments/assets/18d49375-b62a-4864-8c60-7aa77ecb84c9" />
 
 
 Explica per què algunes proves poden continuar passant malgrat el defecte. Adjunta una captura amb proves fallides i una altra després de restaurar el codi.
-**Pendent de la resposta**
+**Algunes proves continuen i passan perfectament, i despres tenim les 5 proves amb entrades que no son vàlides, i s'aturen a la validació inicial i no arriben a executar el calcut modificat **
+
+Algunes proves continuen passant per dos motius: les 5 proves amb entrades nul·les o negatives s'aturen a la validació inicial i no arriben a executar el càlcul modificat, i les 2 proves amb resultats enters exactes (20.0 i 10000.0) donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.
 
 
 ## Activitat 4. Nou requisit: valors no finits
