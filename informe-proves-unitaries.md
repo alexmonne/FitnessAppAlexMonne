@@ -24,9 +24,9 @@
 
 <img width="1775" height="868" alt="Captura de pantalla 2026-12-08 173334" src="https://github.com/user-attachments/assets/ee8178f7-1f04-40d9-8e64-cf8b371d4d97" />
 
+<br>
 
 ## Activitat 2. Amplia les proves
-
 ### Taula Activitat 2:
 <img width="645" height="251" alt="image" src="https://github.com/user-attachments/assets/8babcfc3-0bd1-4667-9aa3-e0dbd899f5dc" />
 
@@ -36,7 +36,7 @@ Afegirem un nou mètode a la `CalculadorIMCUnitTest`
 
 <img width="812" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
 
-
+<br>
 
 Aqui tenim els 5 mètodes de prova autònoms que seran implementats a `CalculadorIMCUnitTest.kt` seguint el patró AAA:
 
