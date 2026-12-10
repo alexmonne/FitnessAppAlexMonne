@@ -17,7 +17,6 @@
 - Per què no cal un emulador?<br>
  **No cal emulador perque son proves unitàries locals, i no cal dependre de interficie gràfica ni de Android**
 <br>
-
 ### Resultat inicial
 
 
