@@ -80,7 +80,8 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 ### Taula Activitat 3:
 
-<img width="616" height="377" alt="image" src="https://github.com/user-attachments/assets/18d49375-b62a-4864-8c60-7aa77ecb84c9" />
+<img width="586" height="142" alt="image" src="https://github.com/user-attachments/assets/c5655446-ff56-4238-b859-ece224c9adf3" />
+
 
 
 Explica per què algunes proves poden continuar passant malgrat el defecte. Adjunta una captura amb proves fallides i una altra després de restaurar el codi.
