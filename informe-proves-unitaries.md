@@ -19,7 +19,7 @@
 
 
 
-### Resultat inicial
+### Resultat inicial:
 
 
 <img width="1775" height="868" alt="Captura de pantalla 2026-12-08 173334" src="https://github.com/user-attachments/assets/ee8178f7-1f04-40d9-8e64-cf8b371d4d97" />
