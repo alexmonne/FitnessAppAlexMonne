@@ -84,9 +84,8 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 
 Explica per què algunes proves poden continuar passant malgrat el defecte. Adjunta una captura amb proves fallides i una altra després de restaurar el codi.
-**Algunes proves continuen i passan perfectament, i despres tenim les 5 proves amb entrades que no son vàlides, i s'aturen a la validació inicial i no arriben a executar el calcut modificat **
 
-Algunes proves continuen passant per dos motius: les 5 proves amb entrades nul·les o negatives s'aturen a la validació inicial i no arriben a executar el càlcul modificat, i les 2 proves amb resultats enters exactes (20.0 i 10000.0) donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.
+**Algunes proves continuen passen per dos motius: d'una banda les 5 proves amb entrades que no són vàlides, i s'aturen a la validació inicial i no arriben a executar el càlcul modificat, despres tenim les 2 proves on el seu resultat és un nùmero enter exacte donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.**
 
 
 ## Activitat 4. Nou requisit: valors no finits
