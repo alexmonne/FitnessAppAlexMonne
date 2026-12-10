@@ -16,7 +16,6 @@
  **Doncs la seva funció és definir el marge de tolerància, admès entre el valor esperat i el real en comparar decimals, el que fara aixo es que evitara que la prova falli**
 - Per què no cal un emulador?<br>
  **No cal emulador perque son proves unitàries locals, i no cal dependre de interficie gràfica ni de Android**
-
 <br>
 
 ### Resultat inicial
