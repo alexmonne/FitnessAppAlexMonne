@@ -30,24 +30,26 @@
 ### Taula Activitat 2:
 <img width="645" height="251" alt="image" src="https://github.com/user-attachments/assets/8babcfc3-0bd1-4667-9aa3-e0dbd899f5dc" />
 
+<br>
 
 ### Implementació dels nous mètodes de prova (Patró AAA)
-Afegirem un nou mètode a la `CalculadorIMCUnitTest`
+Afegirem un nou mètode a la `CalculadorIMCUnitTest`:
 
-<img width="812" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
+<img width="750" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
 
 <br>
 
-Aqui tenim els 5 mètodes de prova autònoms que seran implementats a `CalculadorIMCUnitTest.kt` seguint el patró AAA:
+Aqui tenim els 5 mètodes de prova autònoms que s'han implementat a `CalculadorIMCUnitTest.kt` seguint el patró AAA:
 
+<img width="750" height="470" alt="image" src="https://github.com/user-attachments/assets/2a048352-628a-49c2-8a88-f9ad0d093607" />
+<br>
+<img width="750" height="472" alt="image" src="https://github.com/user-attachments/assets/1a3d1492-0653-4c52-a18b-eeb15f8e6afb" />
+<br>
+<img width="750" height="220" alt="image" src="https://github.com/user-attachments/assets/683d9c33-8eb6-490e-8286-d752aa0915af" />
 
-<img width="731" height="470" alt="image" src="https://github.com/user-attachments/assets/2a048352-628a-49c2-8a88-f9ad0d093607" />
-<img width="727" height="472" alt="image" src="https://github.com/user-attachments/assets/1a3d1492-0653-4c52-a18b-eeb15f8e6afb" />
-<img width="720" height="220" alt="image" src="https://github.com/user-attachments/assets/683d9c33-8eb6-490e-8286-d752aa0915af" />
+<br>
 
-
-
-Ara es mostra els 6 nous mètodes que s'han afegit a la classe, i com podem veure si que passen i en total tenim 13 proves al arxiu `CalculadorIMCUnitTest`
+Ara es mostra els 6 nous mètodes que s'han afegit a la classe, i com podem veure si que passen i en total tenim 13 proves al fitxer `CalculadorIMCUnitTest`
 
 <img width="1791" height="451" alt="Captura de pantalla 2026-12-08 175434" src="https://github.com/user-attachments/assets/7cee4340-2f6b-494c-9cb0-fd897ad4b96c" />
 
