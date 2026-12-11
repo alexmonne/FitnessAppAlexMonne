@@ -110,13 +110,13 @@ Com es pot veure, passen les 13 proves anteriors i fallen les 2 noves. Fallen le
 
 
 ### 3. Green: modificació de la validació inicial
-Ara, el que farem es modificar la condició 'if' del arxiu de CalculadoraIMC.kt, perquè aixi també rebutgi els pesos no finits
+Ara, el que farem es modificar la condició 'if' del arxiu de `CalculadoraIMC.kt`, perquè aixi també rebutgi els pesos no finits
 
 <img width="781" height="580" alt="image" src="https://github.com/user-attachments/assets/7dd627fb-b0d0-48f2-8a3d-50f21d249d6d" />
 
 
 ### 4. Refactor i execució final
-Tornarem al arxiu `CalculadorIMCUnitTest.kt i executarem les proves unitaries. Com podem veure tenim 15 proves i passen totes perfectament
+Tornarem al arxiu `CalculadorIMCUnitTest.kt` i executarem les proves unitaries. Com podem veure tenim 15 proves i passen totes perfectament
 
 <img width="1862" height="515" alt="image" src="https://github.com/user-attachments/assets/7672c686-f294-43ed-b772-61333a5d0bf4" />
 
