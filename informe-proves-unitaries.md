@@ -51,7 +51,7 @@ Aqui tenim els 5 mètodes de prova autònoms que s'han implementat a `Calculador
 
 Ara es mostra els 6 nous mètodes que s'han afegit a la classe, i com podem veure si que passen i en total tenim 13 proves al fitxer `CalculadorIMCUnitTest`
 
-<img width="1791" height="451" alt="Captura de pantalla 2026-12-08 175434" src="https://github.com/user-attachments/assets/7cee4340-2f6b-494c-9cb0-fd897ad4b96c" />
+<img width="1871" height="466" alt="image" src="https://github.com/user-attachments/assets/802ac59f-62ef-4da1-a8f6-ff7dca1a5255" />
 
 
 
