@@ -38,6 +38,7 @@ Afegirem un nou mètode a la `CalculadorIMCUnitTest`:
 <img width="750" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
 
 &nbsp;
+
 Aqui tenim els 5 mètodes de prova autònoms que s'han implementat a `CalculadorIMCUnitTest.kt` seguint el patró AAA
 
 <img width="750" height="470" alt="image" src="https://github.com/user-attachments/assets/2a048352-628a-49c2-8a88-f9ad0d093607" />
@@ -45,7 +46,9 @@ Aqui tenim els 5 mètodes de prova autònoms que s'han implementat a `Calculador
 <img width="750" height="472" alt="image" src="https://github.com/user-attachments/assets/1a3d1492-0653-4c52-a18b-eeb15f8e6afb" />
 <br>
 <img width="750" height="220" alt="image" src="https://github.com/user-attachments/assets/683d9c33-8eb6-490e-8286-d752aa0915af" />
+
 &nbsp;
+
 Ara es mostra els 6 nous mètodes que s'han afegit a la classe, i com podem veure si que passen i en total tenim 13 proves al fitxer `CalculadorIMCUnitTest`
 
 <img width="1871" height="466" alt="image" src="https://github.com/user-attachments/assets/802ac59f-62ef-4da1-a8f6-ff7dca1a5255" />
