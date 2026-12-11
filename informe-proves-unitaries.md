@@ -88,7 +88,7 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 ### Taula Activitat 3:
 
-<img width="586" height="142" alt="image" src="https://github.com/user-attachments/assets/c5655446-ff56-4238-b859-ece224c9adf3" />
+<img width="750" alt="Taula Activitat 3" src="https://github.com/user-attachments/assets/c5655446-ff56-4238-b859-ece224c9adf3" />
 
 &nbsp;
 
