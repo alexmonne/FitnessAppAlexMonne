@@ -37,7 +37,7 @@ Afegirem un nou mètode a la `CalculadorIMCUnitTest`:
 
 <img width="750" height="363" alt="image" src="https://github.com/user-attachments/assets/6afc93e6-4e86-4557-870a-778cd5431f64" />
 
-<br>
+&nbsp;
 
 Aqui tenim els 5 mètodes de prova autònoms que s'han implementat a `CalculadorIMCUnitTest.kt` seguint el patró AAA:
 
