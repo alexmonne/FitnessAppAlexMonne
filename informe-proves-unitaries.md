@@ -62,7 +62,7 @@ Anirem a la classe CalculadoraIMC
 
 <img width="1380" height="622" alt="image" src="https://github.com/user-attachments/assets/96ca0a26-ce7f-4f09-9fbf-ee70740b4a1d" />
 
-
+&nbsp;
 
 Canviarem de manera temporalment return round(imc * 100) / 100 per return round(imc)
 
@@ -74,11 +74,13 @@ Executarem les proves que son 13 proves unitàries, ens **fallen 6 proves**, les
 
 <img width="1747" height="335" alt="Captura de pantalla 2026-12-08 183414" src="https://github.com/user-attachments/assets/cb1fc360-c51f-4fcf-a60c-ef1a3b48f5e3" />
 
+&nbsp;
 
 Un cop acabada la regressió, tornarem a la classe `CalculadoraIMC.kt` i restaurarem la línia original a (`return round(imc * 100) / 100`)
 
 <img width="703" height="447" alt="image" src="https://github.com/user-attachments/assets/19882a7c-1ac9-46a4-b843-151dbe7f5c47" />
 
+&nbsp;
 
 Tornarem a executar les proves unitàries, i hauran de passar 13 proves  
 
@@ -88,14 +90,12 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 <img width="586" height="142" alt="image" src="https://github.com/user-attachments/assets/c5655446-ff56-4238-b859-ece224c9adf3" />
 
+&nbsp;
 
-
-
-Explica per què algunes proves poden continuar passant malgrat el defecte. 
-
-
+- Explica per què algunes proves poden continuar passant malgrat el defecte.<br>
 **Algunes proves continuen passen per dos motius: d'una banda les 5 proves amb entrades que no són vàlides, i s'aturen a la validació inicial i no arriben a executar el càlcul modificat, despres tenim les 2 proves on el seu resultat és un nùmero enter exacte donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.**
 
+<br>
 
 ## Activitat 4. Nou requisit: valors no finits
 
