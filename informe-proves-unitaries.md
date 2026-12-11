@@ -123,4 +123,4 @@ Tornarem al arxiu `CalculadorIMCUnitTest.kt i executarem les proves unitaries. C
 
 - Explica per què comprovar només pes < 0 no és suficient.<br>
 **Pendent de resposta**
-
+&nbsp;
