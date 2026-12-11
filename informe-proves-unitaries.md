@@ -97,25 +97,25 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 
 ## Activitat 4. Nou requisit: valors no finits
 
-### Fase Red, execució dels nous tests
+### 1.Red: creació de les noves proves 
 Afegirem dues proves unitàries independents a l'arxiu `CalculadorIMCUnitTest.kt`
 
 <img width="812" height="627" alt="image" src="https://github.com/user-attachments/assets/a427d6da-054f-4da4-8f72-20d4bb2a216b" />
 
-### Fase Execució dels nous tests abans de modificar el codi
+### 2.Execució dels nous tests abans de modificar el codi
 Ara executarem totes les proves, tambe les dues proves creades ara mateix que son `Double.NaN` i `Double.POSITIVE_INFINITY`. 
 Com es pot veure, passen les 13 proves anteriors i fallen les 2 noves. Fallen les dos creades ara mateix
 
 <img width="1817" height="442" alt="image" src="https://github.com/user-attachments/assets/befd004d-7942-4539-8246-38ca74ba751c" />
 
 
-### Fase Modificació de la validació inicial
+### 3. Green: modificació de la validació inicial
 Ara, el que farem es modificar la condició 'if' del arxiu de CalculadoraIMC.kt, perquè aixi també rebutgi els pesos no finits
 
 <img width="781" height="580" alt="image" src="https://github.com/user-attachments/assets/7dd627fb-b0d0-48f2-8a3d-50f21d249d6d" />
 
 
-### Fase Execució final
+### 4. Refactor i execució final
 Tornarem al arxiu `CalculadorIMCUnitTest.kt i executarem les proves unitaries. Com podem veure tenim 15 proves i passen totes perfectament
 
 <img width="1862" height="515" alt="image" src="https://github.com/user-attachments/assets/7672c686-f294-43ed-b772-61333a5d0bf4" />
@@ -124,4 +124,4 @@ Tornarem al arxiu `CalculadorIMCUnitTest.kt i executarem les proves unitaries. C
 
 - Explica per què comprovar només pes < 0 no és suficient.<br>
 **Pendent de resposta**
-&nbsp;
+
