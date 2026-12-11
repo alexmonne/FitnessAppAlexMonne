@@ -93,7 +93,7 @@ Tornarem a executar les proves unitàries, i hauran de passar 13 proves
 &nbsp;
 
 - Explica per què algunes proves poden continuar passant malgrat el defecte.<br>
-**Algunes proves continuen passen per dos motius: d'una banda les 5 proves amb entrades que no són vàlides, i s'aturen a la validació inicial i no arriben a executar el càlcul modificat, despres tenim les 2 proves on el seu resultat és un nùmero enter exacte donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.**
+**Algunes proves continuen passant per dos motius: d'una banda les 5 proves amb entrades que no són vàlides, i s'aturen a la validació inicial i no arriben a executar el càlcul modificat, després tenim les 2 proves on el seu resultat és un número enter exacte donen el mateix valor tant si s'arrodoneixen a l'enter com a dos decimals.**
 
 ## Activitat 4. Nou requisit: valors no finits
 
