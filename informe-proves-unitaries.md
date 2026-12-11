@@ -120,6 +120,7 @@ Tornarem al arxiu `CalculadorIMCUnitTest.kt i executarem les proves unitaries. C
 
 <img width="1862" height="515" alt="image" src="https://github.com/user-attachments/assets/7672c686-f294-43ed-b772-61333a5d0bf4" />
 
+&nbsp;
 
 - Explica per què comprovar només pes < 0 no és suficient.<br>
 **Pendent de resposta**
