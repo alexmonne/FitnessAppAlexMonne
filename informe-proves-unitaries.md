@@ -123,5 +123,5 @@ Tornarem al arxiu `CalculadorIMCUnitTest.kt` i executarem les proves unitaries. 
 &nbsp;
 
 - Explica per què comprovar només pes < 0 no és suficient.<br>
-**Pendent de resposta**
-
+**Comprovar només `pes < 0` no és suficient perquè `Double.POSITIVE_INFINITY`, és més gran que zero i passa la validació retornant `Infinity`. A més, el `Double.NaN`, no té cap ordre numèric i el que passarà és que quan es faci la comprovació ell donara `false`, i el que farà es que la funció retornarà `NaN` en lloc de `0.0`.**
+ 
