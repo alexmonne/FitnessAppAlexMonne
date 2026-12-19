@@ -75,10 +75,15 @@ jobs:
       - name: Donar permisos a Gradle
         run: chmod +x gradlew
 
+      - name: Activar KVM
+        run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+
       - name: Executar proves instrumentades
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 29
+          arch: x86_64
+          emulator-options: -no-window -noaudio -no-boot-anim -no-snapshot-save
           script: ./gradlew :app:connectedDebugAndroidTest
 
   build-apk:
