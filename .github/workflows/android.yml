@@ -1,0 +1,111 @@
+name: FitnessApp CI/CD
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    name: Proves unitàries
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarregar el codi
+        uses: actions/checkout@v6
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Donar permisos a Gradle
+        run: chmod +x gradlew
+
+      - name: Executar proves unitàries
+        run: ./gradlew :app:testDebugUnitTest
+
+  lint:
+    name: Android Lint
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarregar el codi
+        uses: actions/checkout@v6
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Donar permisos a Gradle
+        run: chmod +x gradlew
+
+      - name: Executar Android Lint
+        run: ./gradlew :app:lintDebug
+
+      - name: Guardar informe Lint
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lint-report
+          path: app/build/reports/lint-results-debug.html
+          retention-days: 15
+
+  ui-tests:
+    name: Proves d'integració
+    needs: [unit-tests, lint]
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarregar el codi
+        uses: actions/checkout@v6
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Donar permisos a Gradle
+        run: chmod +x gradlew
+
+      - name: Executar proves instrumentades
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 29
+          script: ./gradlew :app:connectedDebugAndroidTest
+
+  build-apk:
+    name: Generar APK Debug
+    needs: ui-tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descarregar el codi
+        uses: actions/checkout@v6
+
+      - name: Configurar Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Donar permisos a Gradle
+        run: chmod +x gradlew
+
+      - name: Generar APK Debug
+        run: ./gradlew :app:assembleDebug
+
+      - name: Pujar APK com a artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FitnessApp-debug
+          path: app/build/outputs/apk/debug/*.apk
+          retention-days: 30
+          if-no-files-found: error
