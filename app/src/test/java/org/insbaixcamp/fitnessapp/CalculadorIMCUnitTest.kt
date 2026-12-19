@@ -15,18 +15,18 @@ class CalculadorIMCUnitTest {
 
     @Test
     fun testCalcularIMC_AlcadaBaixa() {
-        val pes = 60
+        val pes = 60.0
         val alçada = 90
         val imc = CalculadoraIMC.calcularIMC(pes, alçada)
-        assertEquals(70.0, imc, 0.01)
+        assertEquals(74.07, imc, 0.01)
     }
 
     @Test
     fun testCalcularIMC_AlcadaAlta() {
-        val pes = 60
+        val pes = 60.0
         val alçada = 200
         val imc = CalculadoraIMC.calcularIMC(pes, alçada)
-        assertEquals(11.2, imc, 0.01)
+        assertEquals(15.0, imc, 0.01)
     }
 
 }
