@@ -20,6 +20,7 @@ import org.insbaixcamp.fitnessapp.ui.screen.ProfileScreen
 import org.insbaixcamp.fitnessapp.ui.vm.TrainingScreen
 import org.insbaixcamp.fitnessapp.ui.theme.FitnessAppTheme
 import java.time.temporal.ValueRange
+import androidx.compose.foundation.layout.Box
 import java.util.Date
 
 class MainActivity : ComponentActivity() {
@@ -29,8 +30,10 @@ class MainActivity : ComponentActivity() {
         setContent {
             FitnessAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
+                    Box(modifier = Modifier.padding(innerPadding)) {
                     TrainingScreen()
                 }
+            }
             }
         }
     }
